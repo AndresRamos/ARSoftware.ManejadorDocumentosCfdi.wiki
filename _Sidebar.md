@@ -7,3 +7,4 @@
 * [Solicitud](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Solicitud)
 * [Solicitud De Autenticacion](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Solicitud-De-Autenticacion)
 * [Solicitud De Solicitud](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Solicitud-De-Solicitud)
+* [Solicitud De Verificacion](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Solicitud-De-Verificacion)
