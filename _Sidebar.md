@@ -4,3 +4,4 @@
 
 # Solicitudes
 * [Crear Solicitud](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Crear-Solicitud)
+* [Solicitud](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Solicitud)
