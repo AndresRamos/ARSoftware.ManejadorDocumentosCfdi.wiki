@@ -16,5 +16,6 @@
 2. Darle doble click al archivo **Presentation.WpfApp.exe** para ejecutar y abrir la aplicacion.
 
 # Siguientes Pasos
+1. [Iniciar Sesion](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Iniciar-Sesion) para ingresar a la aplicacion.
 1. Modificar la [Configuracion General](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Configuracion-General).
-2. [Crear Solicitud](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Crear-Solicitud) de descarga de CFDIs.
+1. [Crear Solicitud](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Crear-Solicitud) de descarga de CFDIs.
