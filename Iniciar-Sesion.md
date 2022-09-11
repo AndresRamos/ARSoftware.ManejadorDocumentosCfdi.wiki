@@ -29,3 +29,5 @@ Una vez que el usuario inicia sesion debe de seleccionar la empresa con la que v
 1. Dar click en el boton **Seleccionar**.
 1. Se cierra la ventana **Seleccionar Empresa**.
 1. El usuario ya esta listo para interactuar con la aplicacion.
+
+_* Si no se muestra ninguna empresa en el listado de empresas es necesario primero [crear una empresa](https://github.com/AndresRamos/ARSoftware.ManejadorDocumentosCfdi/wiki/Empresas)._
